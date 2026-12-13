@@ -1,6 +1,7 @@
 import React from 'react';
 import { Outlet } from 'react-router-dom';
 import ContactEmail from './components/ContactEmail';
+import ContactMessage from './components/ContactMessage';
 import './portfolio.css';
 
 export default function App() {
@@ -9,7 +10,8 @@ export default function App() {
     <main id="content"><Outlet/></main>
     <footer id="contact"><p className="field">Contact</p><h2>Get in touch</h2><p>Interested in applied AI/ML and Python backend roles in Pune and remote across India.</p>
       <div className="proof"><ContactEmail/><a href="https://linkedin.com/in/prashikbhimte29">LinkedIn ↗</a><a href="https://github.com/PrashikBhimte">GitHub ↗</a></div>
-      <small>Prashik Bhimte <a href="/login">Admin sign-in</a></small>
+      <ContactMessage/>
+      <small>Prashik Bhimte</small>
     </footer></div></div>;
 }
 

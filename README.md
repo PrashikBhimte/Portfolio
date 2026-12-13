@@ -1,12 +1,21 @@
-# React + Vite
+# Prashik Bhimte portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the React/Vite portfolio in [`frontend/`](frontend/). The public pages are maintained in Git. The homepage features three projects, and the Projects page contains the full case study archive.
 
-Currently, two official plugins are available:
+## Local preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open `http://localhost:5173/`. Run `npm run build` before releasing changes.
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Deployment
+
+The frontend Vercel project should use `frontend` as its Root Directory, `npm run build` as its build command, and `dist` as its output directory. `main` is the intended production branch. `version2.0` and `version1.0` remain as historical branches. Review the deployment settings and a preview build before changing production branch tracking.
+
+The public pages do not require a backend. The email link works independently. To enable the optional message form, set `VITE_CONTACT_API_URL` to the origin of the separate `Portfolio-Server` contact service. Do not commit environment files or credentials.
+
+See [MAINTENANCE.md](MAINTENANCE.md) for editing and release notes.

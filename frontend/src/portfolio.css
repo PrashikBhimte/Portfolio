@@ -17,10 +17,13 @@
 .lead {font-size:clamp(1.03rem,2vw,1.25rem);max-width:49ch}
 .action {display:inline-block;background:#253f30;color:white;padding:11px 19px;margin-top:20px;border-radius:4px}
 .intro figure {margin:0;background:#dce3d5;padding:12px}.intro img {display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover}.intro figcaption {padding:10px 2px 0}
-.work,#experience,#education,.portfolio footer {border-top:2px solid #394c40;padding:36px 0 48px}
+.work,.content-section,.portfolio footer {border-top:2px solid #394c40;padding:36px 0 48px}
 .study,.role {border-top:1px solid #a4ac9f;padding:22px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:6%}
-.study details {align-self:start}.portfolio summary {cursor:pointer;font-weight:650;color:#30563e;padding:8px 0}
+.study-body>p {margin-top:0}.work-intro {max-width:72ch;margin:-8px 0 32px}.study details {align-self:start}.portfolio summary {cursor:pointer;font-weight:650;color:#30563e;padding:8px 0}
 .study details p,.role p {margin:8px 0}.proof {flex-wrap:wrap;gap:12px 24px;margin:18px 0}.proof a {color:#294f36;text-decoration:underline;font-weight:650}
 .role {grid-template-columns:1fr 2.2fr}.portfolio small {border-top:1px solid #a4ac9f;margin-top:32px;padding-top:14px}
-@media(max-width:620px){.intro {grid-template-columns:1fr;gap:24px}.intro figure {max-width:175px}.study,.role {grid-template-columns:1fr;gap:10px}.portfolio nav {font-size:.91rem}.portfolio header {gap:8px}}
+.content-section>h2 {max-width:18ch}.focus-grid,.credential-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.focus-grid>div,.credential-list>article {border-top:1px solid #a4ac9f;padding-top:18px}.focus-grid h3,.credential-list h3 {font-size:1.5rem}.content-section a {color:#294f36;font-weight:650}.credential-primary {background:#dce3d5;border-left:5px solid #406448;padding:22px clamp(18px,3vw,34px);margin-bottom:24px}.credential-primary h3 {font-size:clamp(1.6rem,3vw,2.4rem)}.credential-primary p {max-width:75ch}.credential-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+.more-work-links {display:flex;flex-wrap:wrap;gap:12px}.more-work-links a {display:inline-block;border:1px solid #829184;border-radius:4px;padding:8px 12px;text-decoration:none}.more-work-links a:hover {background:#dce3d5}.study {scroll-margin-top:20px}
+.contact-message {max-width:680px;margin-top:34px}.contact-message h3 {font-size:1.8rem}.contact-message label {display:block;font-weight:650;margin:14px 0}.contact-message input,.contact-message textarea {display:block;width:100%;box-sizing:border-box;padding:10px;border:1px solid #829184;border-radius:4px;background:#fff;color:#202a24;font:inherit}.contact-fields {display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-message button {background:#253f30;color:#fff;border:0;border-radius:4px;padding:11px 19px;font:inherit;cursor:pointer}.contact-message button:disabled {opacity:.6;cursor:wait}
+@media(max-width:620px){.intro {grid-template-columns:1fr;gap:24px}.intro figure {max-width:175px}.study,.role,.contact-fields,.focus-grid,.credential-list {grid-template-columns:1fr;gap:10px}.portfolio nav {font-size:.91rem}.portfolio header {gap:8px}}
 @media(prefers-reduced-motion:reduce){html {scroll-behavior:auto!important}}
