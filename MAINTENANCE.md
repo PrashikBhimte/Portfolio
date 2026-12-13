@@ -1,0 +1,3 @@
+From frontend/ run npm ci, npm run dev, or npm run build followed by npm run preview. Edit src/projects.js for case studies and proof links, pages/Home.jsx under src for experience and education, and src/App.jsx for contact destinations. Public pages read this content locally. Admin routes still use VITE_API_URL and the existing Express API. Keep environment files local. Review desktop and mobile, expand each case and check proof links before release.
+
+The existing Vercel portfolio and portfolio-backend deployments both recorded commit 306ceae from version2.0. Confirm project root, production branch and environment settings in Vercel before approving a release. Do not publish the review branch without approval.

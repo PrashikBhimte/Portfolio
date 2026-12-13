@@ -1,0 +1,26 @@
+.portfolio {background:#f6f4ec;color:#202a24;font:1rem/1.6 system-ui,sans-serif;min-height:100vh}
+.sheet {max-width:1120px;margin:auto;padding:0 clamp(18px,5vw,72px)}
+.portfolio header,.portfolio nav,.proof,.portfolio small {display:flex;align-items:center;gap:clamp(12px,3vw,36px)}
+.portfolio header,.portfolio small {justify-content:space-between}
+.portfolio header {padding:15px 0;border-bottom:1px solid #a4ac9f}
+.portfolio a,.portfolio summary {text-underline-offset:4px}
+.portfolio a:hover,.portfolio summary:hover {text-decoration:underline}
+.portfolio :focus-visible {outline:3px solid #9b421e;outline-offset:4px}
+.skip {position:absolute;left:-10000px}.skip:focus {left:10px;top:8px;background:white;padding:8px;z-index:2}
+.brand,.portfolio h1,.portfolio h2,.portfolio h3 {font-family:Georgia,serif;letter-spacing:-.045em;line-height:1.06}
+.brand {font-size:2.2rem;font-weight:700}.brand span,.intro em {color:#406448}
+.intro {display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:6%;padding:clamp(36px,6vw,76px) 0}
+.portfolio h1 {font-size:clamp(3rem,8vw,6.8rem);margin:.18em 0}
+.portfolio h2,.work>h1 {font-size:clamp(2.25rem,5vw,4rem);margin:0 0 24px}
+.portfolio h3 {font-size:clamp(1.55rem,3vw,2.35rem);margin:6px 0 10px}
+.field,.portfolio time,.portfolio figcaption {font:600 .78rem/1.5 ui-monospace,monospace;letter-spacing:.035em;color:#47614b}
+.lead {font-size:clamp(1.03rem,2vw,1.25rem);max-width:49ch}
+.action {display:inline-block;background:#253f30;color:white;padding:11px 19px;margin-top:20px;border-radius:4px}
+.intro figure {margin:0;background:#dce3d5;padding:12px}.intro img {display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover}.intro figcaption {padding:10px 2px 0}
+.work,#experience,#education,.portfolio footer {border-top:2px solid #394c40;padding:36px 0 48px}
+.study,.role {border-top:1px solid #a4ac9f;padding:22px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:6%}
+.study details {align-self:start}.portfolio summary {cursor:pointer;font-weight:650;color:#30563e;padding:8px 0}
+.study details p,.role p {margin:8px 0}.proof {flex-wrap:wrap;gap:12px 24px;margin:18px 0}.proof a {color:#294f36;text-decoration:underline;font-weight:650}
+.role {grid-template-columns:1fr 2.2fr}.portfolio small {border-top:1px solid #a4ac9f;margin-top:32px;padding-top:14px}
+@media(max-width:620px){.intro {grid-template-columns:1fr;gap:24px}.intro figure {max-width:175px}.study,.role {grid-template-columns:1fr;gap:10px}.portfolio nav {font-size:.91rem}.portfolio header {gap:8px}}
+@media(prefers-reduced-motion:reduce){html {scroll-behavior:auto!important}}

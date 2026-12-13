@@ -1,19 +1,15 @@
-import React, { useContext } from 'react';
+import React from 'react';
 import { Outlet } from 'react-router-dom';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import { ThemeContext } from './contexts/ThemeContext';
+import ContactEmail from './components/ContactEmail';
+import './portfolio.css';
 
 export default function App() {
-  const { theme } = useContext(ThemeContext);
-
-  return (
-    <div className={`flex flex-col min-h-screen ${theme === 'dark' ? 'bg-dark-bg' : 'bg-primary-bg'}`}>
-      <Navbar />
-      <main>
-        <Outlet />
-      </main>
-      <Footer />
-    </div>
-  );
+  return <div className="portfolio"><div className="sheet"><a className="skip" href="#content">Skip to content</a>
+    <header><a className="brand" href="/">PB<span>.</span></a><nav aria-label="Main navigation"><a href="/projects">Projects</a><a href="/#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+    <main id="content"><Outlet/></main>
+    <footer id="contact"><p className="field">Contact</p><h2>Get in touch</h2><p>Interested in applied AI/ML and Python backend roles in Pune and remote across India.</p>
+      <div className="proof"><ContactEmail/><a href="https://linkedin.com/in/prashikbhimte29">LinkedIn ↗</a><a href="https://github.com/PrashikBhimte">GitHub ↗</a></div>
+      <small>Prashik Bhimte <a href="/login">Admin sign-in</a></small>
+    </footer></div></div>;
 }
+
