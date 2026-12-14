@@ -12,10 +12,14 @@ export default function Home() {
       <a className="action" href="#projects">Explore my work ↓</a></div>
       <figure className="hero-visual" aria-label="Illustration of a Python machine learning workflow">
         <div className="visual-topline"><span><i/><i/><i/></span><span>workflow.py</span><span>01 / 03</span></div>
-        <div className="visual-body" aria-hidden="true">
-          <div className="visual-code"><span className="code-muted"># from data to deployment</span><span><b>model</b> = Pipeline([</span><span className="code-indent"><b>"prepare"</b>, transform,</span><span className="code-indent"><b>"predict"</b>, classifier</span><span>])</span></div>
-          <div className="visual-flow"><span className="flow-node">DATA</span><span className="flow-link"/><span className="flow-node flow-node-active">MODEL</span><span className="flow-link"/><span className="flow-node">API</span></div>
-          <div className="visual-output"><span className="output-pulse"/> inference ready <span className="output-arrow">↗</span></div>
+        <div className="visual-body orbit-visual" aria-hidden="true">
+          <div className="orbit-stage">
+            <div className="orbit-ring orbit-ring-outer"/>
+            <div className="orbit-ring orbit-ring-inner"/>
+            <div className="orbit-track"><span className="orbit-satellite"/><span className="orbit-satellite orbit-satellite-second"/></div>
+            <div className="orbit-core"><span>PYTHON</span><strong>AI / ML</strong><small>ENGINEERING</small></div>
+          </div>
+          <div className="orbit-footer"><span>DATA</span><span>→</span><span>MODEL</span><span>→</span><span>DEPLOY</span></div>
         </div>
         <figcaption>Python · Machine learning · Production</figcaption>
       </figure>
