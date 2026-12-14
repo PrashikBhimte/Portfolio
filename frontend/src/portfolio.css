@@ -34,15 +34,15 @@
 .portfolio .action,.portfolio .more-work-links a,.portfolio .proof a {transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease}
 .portfolio .action:hover,.portfolio .more-work-links a:hover {transform:translateY(-3px);box-shadow:0 5px 0 #c9d4c7;text-decoration:none}
 .portfolio .proof a:hover {transform:translateX(3px)}
-.visual-code>span {padding:0 6px;margin-left:-6px;border-left:2px solid transparent;animation:code-scan 6s ease-in-out infinite}
-.visual-code>span:nth-child(2) {animation-delay:1.2s}.visual-code>span:nth-child(3) {animation-delay:2.4s}.visual-code>span:nth-child(4) {animation-delay:3.6s}.visual-code>span:nth-child(5) {animation-delay:4.8s}
-.visual-flow .flow-node {animation:node-signal 4.5s ease-in-out infinite}.visual-flow .flow-node:nth-child(3) {animation-delay:1.5s}.visual-flow .flow-node:nth-child(5) {animation-delay:3s}
-.visual-flow .flow-link {height:3px}.visual-flow .flow-link:after {height:3px;top:0;width:45%;left:-45%;background:linear-gradient(90deg,transparent,#d6ffb8);animation:data-flow 2.25s linear infinite}.visual-flow .flow-link:nth-child(4):after {animation-delay:1.1s}
-.output-pulse {animation:status-pulse 2s ease-in-out infinite}.visual-output {animation:output-signal 4.5s ease-in-out infinite}
+.visual-code>span {padding:0 6px;margin-left:-6px;border-left:2px solid transparent;animation:code-scan 10s ease-in-out infinite}
+.visual-code>span:nth-child(2) {animation-delay:2s}.visual-code>span:nth-child(3) {animation-delay:4s}.visual-code>span:nth-child(4) {animation-delay:6s}.visual-code>span:nth-child(5) {animation-delay:8s}
+.visual-flow .flow-node {animation:node-signal 9s ease-in-out infinite}.visual-flow .flow-node:nth-child(3) {animation-delay:3s}.visual-flow .flow-node:nth-child(5) {animation-delay:6s}
+.visual-flow .flow-link {height:3px}.visual-flow .flow-link:after {height:3px;top:0;width:45%;left:0;background:#d6ffb8;animation:flow-travel 9s linear infinite;will-change:transform}.visual-flow .flow-link:nth-child(4):after {animation-delay:3s}
+.output-pulse {animation:status-pulse 9s ease-in-out infinite}.visual-output {color:#bde5a4}
 @keyframes hero-enter {from {opacity:0;transform:translateY(22px)}to {opacity:1;transform:translateY(0)}}
 @keyframes code-enter {from {opacity:0;transform:translateX(-12px)}to {opacity:1;transform:translateX(0)}}
-@keyframes status-pulse {50% {box-shadow:0 0 0 8px #bde5a414}}
+@keyframes status-pulse {0%,65%,100% {opacity:.5;transform:scale(.8)}78% {opacity:1;transform:scale(1.45)}}
 @keyframes code-scan {0%,19%,100% {background:transparent;border-color:transparent}5%,14% {background:#bde5a429;border-color:#bde5a4}}
-@keyframes node-signal {0%,28%,100% {box-shadow:none;filter:brightness(1)}8%,20% {box-shadow:0 0 0 5px #bde5a43d,0 0 22px #bde5a46b;filter:brightness(1.3)}}
-@keyframes output-signal {0%,65%,100% {color:#bde5a4}78% {color:#fff;text-shadow:0 0 12px #bde5a4}}
+@keyframes node-signal {0%,28%,100% {opacity:.65}8%,20% {opacity:1}}
+@keyframes flow-travel {0% {opacity:0;transform:translateX(-100%)}3% {opacity:1}30% {opacity:1;transform:translateX(230%)}33%,100% {opacity:0;transform:translateX(230%)}}
 @media(prefers-reduced-motion:reduce){.portfolio * {animation-duration:.01ms!important;transition-duration:.01ms!important}}
