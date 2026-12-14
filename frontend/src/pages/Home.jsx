@@ -1,5 +1,4 @@
 import React from 'react';
-import portrait from '../assets/headshot.png';
 import Projects from './Projects';
 
 const linkedin = 'https://in.linkedin.com/in/prashikbhimte29';
@@ -11,7 +10,15 @@ export default function Home() {
       <p className="lead">I’m a 2026 computer science graduate who builds the path from a model or idea to a usable product: Python APIs, practical interfaces, and deployment.</p>
       <p>My work spans a phishing warning extension, ML prediction services, hospital appointment software, and on-device inference for sensor hardware.</p>
       <a className="action" href="#projects">Explore my work ↓</a></div>
-      <figure><img src={portrait} alt="Prashik Bhimte" width="340" height="370"/><figcaption>Chandrapur, Maharashtra</figcaption></figure>
+      <figure className="hero-visual" aria-label="Illustration of a Python machine learning workflow">
+        <div className="visual-topline"><span><i/><i/><i/></span><span>workflow.py</span><span>01 / 03</span></div>
+        <div className="visual-body" aria-hidden="true">
+          <div className="visual-code"><span className="code-muted"># from data to deployment</span><span><b>model</b> = Pipeline([</span><span className="code-indent"><b>"prepare"</b>, transform,</span><span className="code-indent"><b>"predict"</b>, classifier</span><span>])</span></div>
+          <div className="visual-flow"><span className="flow-node">DATA</span><span className="flow-link"/><span className="flow-node flow-node-active">MODEL</span><span className="flow-link"/><span className="flow-node">API</span></div>
+          <div className="visual-output"><span className="output-pulse"/> inference ready <span className="output-arrow">↗</span></div>
+        </div>
+        <figcaption>Python · Machine learning · Production</figcaption>
+      </figure>
     </section>
 
     <section id="approach" className="content-section"><p className="field">What I work with</p><h2>From model to product</h2>
