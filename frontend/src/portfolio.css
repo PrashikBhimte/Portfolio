@@ -27,3 +27,16 @@
 .contact-message {max-width:680px;margin-top:34px}.contact-message h3 {font-size:1.8rem}.contact-message label {display:block;font-weight:650;margin:14px 0}.contact-message input,.contact-message textarea {display:block;width:100%;box-sizing:border-box;padding:10px;border:1px solid #829184;border-radius:4px;background:#fff;color:#202a24;font:inherit}.contact-fields {display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-message button {background:#253f30;color:#fff;border:0;border-radius:4px;padding:11px 19px;font:inherit;cursor:pointer}.contact-message button:disabled {opacity:.6;cursor:wait}
 @media(max-width:620px){.intro {grid-template-columns:1fr;gap:24px}.intro figure {max-width:380px;width:calc(100% - 14px)}.study,.role,.contact-fields,.focus-grid,.credential-list {grid-template-columns:1fr;gap:10px}.portfolio nav {font-size:.91rem}.portfolio header {gap:8px}}
 @media(prefers-reduced-motion:reduce){html {scroll-behavior:auto!important}.flow-link:after,.flow-node-active {animation:none}}
+.scroll-progress {position:fixed;z-index:10;top:0;left:0;right:0;height:4px;background:#406448;transform:scaleX(0);transform-origin:left;pointer-events:none}
+.intro>div {animation:hero-enter .8s both}.intro .hero-visual {animation:hero-enter .9s .14s both}
+.portfolio.motion-ready .content-section,.portfolio.motion-ready .work,.portfolio.motion-ready .study,.portfolio.motion-ready .role,.portfolio.motion-ready .credential-primary,.portfolio.motion-ready .credential-list>article {opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.portfolio.motion-ready .is-visible {opacity:1;transform:translateY(0)}
+.portfolio .action,.portfolio .more-work-links a,.portfolio .proof a {transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease}
+.portfolio .action:hover,.portfolio .more-work-links a:hover {transform:translateY(-3px);box-shadow:0 5px 0 #c9d4c7;text-decoration:none}
+.portfolio .proof a:hover {transform:translateX(3px)}
+.visual-code>span {animation:code-enter .6s both}.visual-code>span:nth-child(2) {animation-delay:.3s}.visual-code>span:nth-child(3) {animation-delay:.6s}.visual-code>span:nth-child(4) {animation-delay:.9s}.visual-code>span:nth-child(5) {animation-delay:1.2s}
+.output-pulse {animation:status-pulse 2s ease-in-out infinite}.visual-output {animation:code-enter .7s 1.5s both}
+@keyframes hero-enter {from {opacity:0;transform:translateY(22px)}to {opacity:1;transform:translateY(0)}}
+@keyframes code-enter {from {opacity:0;transform:translateX(-12px)}to {opacity:1;transform:translateX(0)}}
+@keyframes status-pulse {50% {box-shadow:0 0 0 8px #bde5a414}}
+@media(prefers-reduced-motion:reduce){.portfolio * {animation-duration:.01ms!important;transition-duration:.01ms!important}}
