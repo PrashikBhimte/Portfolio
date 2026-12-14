@@ -1,16 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Projects from './Projects';
 
 const linkedin = 'https://in.linkedin.com/in/prashikbhimte29';
 
 export default function Home() {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const [allowOrbitMotion, setAllowOrbitMotion] = useState(false);
   return <>
     <section className="intro"><div><p className="field">Applied AI/ML & Python backend engineering</p>
       <h1>Prashik<br/><em>Bhimte.</em></h1>
       <p className="lead">I’m a 2026 computer science graduate who builds the path from a model or idea to a usable product: Python APIs, practical interfaces, and deployment.</p>
       <p>My work spans a phishing warning extension, ML prediction services, hospital appointment software, and on-device inference for sensor hardware.</p>
       <a className="action" href="#projects">Explore my work ↓</a></div>
-      <figure className="hero-visual" aria-label="Illustration of a Python machine learning workflow">
+      <figure className={`hero-visual${allowOrbitMotion ? ' motion-override' : ''}`} aria-label="Illustration of a Python machine learning workflow">
         <div className="visual-topline"><span><i/><i/><i/></span><span>workflow.py</span><span>01 / 03</span></div>
         <div className="visual-body orbit-visual" aria-hidden="true">
           <div className="orbit-stage">
@@ -21,7 +23,7 @@ export default function Home() {
           </div>
           <div className="orbit-footer"><span>DATA</span><span>→</span><span>MODEL</span><span>→</span><span>DEPLOY</span></div>
         </div>
-        <figcaption>Python · Machine learning · Production</figcaption>
+        <figcaption>Python · Machine learning · Production{prefersReducedMotion && <button className="motion-toggle" type="button" onClick={() => setAllowOrbitMotion(value => !value)}>{allowOrbitMotion ? 'Pause animation' : 'Play animation'}</button>}</figcaption>
       </figure>
     </section>
 
