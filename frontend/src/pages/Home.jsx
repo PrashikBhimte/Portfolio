@@ -16,7 +16,7 @@ export default function Home() {
           <div className="orbit-stage">
             <div className="orbit-ring orbit-ring-outer"/>
             <div className="orbit-ring orbit-ring-inner"/>
-            <div className="orbit-track"><span className="orbit-satellite"/><span className="orbit-satellite orbit-satellite-second"/></div>
+            <div className="orbit-track"><span className="orbit-satellite"/></div>
             <div className="orbit-core"><span>PYTHON</span><strong>AI / ML</strong><small>ENGINEERING</small></div>
           </div>
           <div className="orbit-footer"><span>DATA</span><span>→</span><span>MODEL</span><span>→</span><span>DEPLOY</span></div>
